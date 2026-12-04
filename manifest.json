@@ -1,13 +1,13 @@
 {
-  "name": "We Write - Short Posts & Music",
-  "short_name": "We Write",
-  "description": "Share thoughts and music with the community. Works offline!",
+  "name": "WE WRITE — Short thoughts & music",
+  "short_name": "WE WRITE",
+  "description": "A little corner of the internet for short thoughts, reactions, conversations, and music.",
   "start_url": "/index.html",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#ffffff",
-  "theme_color": "#ff0b58",
+  "background_color": "#f5f6fa",
+  "theme_color": "#f5f6fa",
   "icons": [
     {
       "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%23ff0b58' width='192' height='192'/><text x='50%' y='50%' font-size='96' font-weight='bold' fill='white' text-anchor='middle' dominant-baseline='middle' font-family='system-ui'>W</text></svg>",
@@ -29,7 +29,10 @@
       "form_factor": "narrow"
     }
   ],
-  "categories": ["social", "productivity"],
+  "categories": [
+    "social",
+    "productivity"
+  ],
   "shortcuts": [
     {
       "name": "New Post",
