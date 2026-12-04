@@ -4,9 +4,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Enter name — Minimal Feed</title>
+  <title>Choose your name — WE WRITE</title>
   <link rel="manifest" href="manifest.json">
-  <meta name="theme-color" content="#ff0b58">
+  <meta name="theme-color" content="#f5f6fa">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -167,14 +167,15 @@
       line-height: 1.5;
     }
   </style>
+  <link rel="stylesheet" href="theme.css">
 </head>
-<body>
+<body data-page="name">
   <div class="card">
     <h1>👋 Welcome</h1>
     <label for="name">Enter your name (displayed with posts)</label>
     <input id="name" type="text" maxlength="40" placeholder="e.g. Alex Chen" autofocus />
     <button id="continue">Continue</button>
-    <small>✨ Names are stored in your browser cache. Clear your browser cache to change your name. No account required.</small>
+    <small>✨ Your display name stays in this browser. No account needed.</small>
   </div>
 
   <script type="module">

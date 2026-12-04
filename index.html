@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Minimal Feed</title>
+  <title>WE WRITE — A little corner of the internet</title>
   <link rel="manifest" href="manifest.json">
-  <meta name="theme-color" content="#ff0b58">
+  <meta name="theme-color" content="#f5f6fa">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="We Write">
@@ -638,8 +638,9 @@
     button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
     @media(max-width:720px){header{padding:10px 12px;gap:10px;flex-wrap:wrap}.brand-logo{gap:8px}.brand-letter{font-size:21px}.tagline{font-size:8px}.menu{gap:4px;flex-wrap:wrap;justify-content:flex-end}.menu a{font-size:11px;padding:6px 7px}.user-profile{font-size:11px;padding:6px 8px}.post-btn{padding:8px 12px}.layout{margin:16px auto}.card{padding:14px}}
   </style>
+  <link rel="stylesheet" href="theme.css">
 </head>
-<body>
+<body data-page="feed">
 
   <header>
     <div class="brand" id="logo">
@@ -648,7 +649,7 @@
         <span class="brand-space"></span>
         <span class="brand-letter">W</span><span class="brand-letter">R</span><span class="brand-letter">I</span><span class="brand-letter">T</span><span class="brand-letter">E</span>
       </div>
-      <div class="tagline">The Wall of the Internet</div>
+      <div class="tagline">A little corner of the internet</div>
     </div>
 
     <nav class="menu">
@@ -668,8 +669,8 @@
     <!-- FEED -->
     <main>
       <div class="top-info">
-        <span>✨ Short posts and music. Find easter eggs too :-)</span>
-        <span class="post-counter"><span id="postCount">0</span> posts shared</span>
+        <span>Short thoughts, good music, and the occasional internet surprise.</span>
+        <span class="post-counter"><span id="postCount">0</span> recent posts</span>
       </div>
 
       <div id="skeleton-loader" style="display:none;">
@@ -687,7 +688,7 @@
 
       <div id="feed"></div>
       <button id="loadMorePosts" class="card-action-btn" type="button" style="display:none;width:100%;margin:8px 0 24px;">Load older posts</button>
-      <div id="empty" class="empty" style="display:none;">No posts yet. Be the first to share! 🚀</div>
+      <div id="empty" class="empty" style="display:none;"><div class="empty-mark" aria-hidden="true">✦</div><h2>It’s quiet in here.</h2><p>Every good corner of the internet starts with one thought. Drop yours.</p><a class="empty-cta" href="post.html">Write the first post <span aria-hidden="true">↗</span></a></div>
     </main>
 
     <!-- LEADERBOARD -->

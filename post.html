@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Share Your Thoughts</title>
+  <title>Write a thought — WE WRITE</title>
   <link rel="manifest" href="manifest.json">
-  <meta name="theme-color" content="#ff0b58">
+  <meta name="theme-color" content="#f5f6fa">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -253,8 +253,9 @@
     button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
     @media(max-width:600px){.container{margin:18px auto;padding:0 14px}.row{align-items:center;gap:10px}.card{padding:22px 18px}}
   </style>
+  <link rel="stylesheet" href="theme.css">
 </head>
-<body>
+<body data-page="compose">
   <header>
     <div class="brand">✍️ Share Your Thoughts</div>
     <div><button id="cancel">Cancel</button></div>

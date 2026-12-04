@@ -1,6 +1,6 @@
 // service-worker.js - Progressive Web App offline support
 
-const CACHE_NAME = 'we-write-v3';
+const CACHE_NAME = 'we-write-v4';
 const STATIC_ASSETS = [
   '/',
   '/index.html',
@@ -9,12 +9,15 @@ const STATIC_ASSETS = [
   '/post-detail.html',
   '/reply.html',
   '/music.html',
-  '/about.html',\n  '/notifications.html',\n  '/admin.html',
+  '/about.html',
+  '/notifications.html',
+  '/admin.html',
   '/unlock.html',
   '/feed.js',
   '/firebase.js',
   '/share-utils.js',
-  '/manifest.json'
+  '/manifest.json',
+  '/theme.css'
 ];
 
 // Install event - cache static assets
