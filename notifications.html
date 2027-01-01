@@ -12,6 +12,7 @@ button{border:1px solid var(--line);background:#202630;color:var(--text);border-
 .item{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:15px;padding:16px;margin:10px 0;transition:.2s}.item.unread{border-color:rgba(255,11,88,.6);background:linear-gradient(100deg,rgba(255,11,88,.08),var(--card) 65%)}.dot{width:9px;height:9px;border-radius:50%;background:var(--pink);margin-top:6px;flex:none}.message{flex:1;line-height:1.5;font-size:14px}.meta{color:var(--muted);font-size:12px;margin-top:6px}.empty{text-align:center;padding:60px 20px;color:var(--muted);background:var(--card);border:1px dashed var(--line);border-radius:16px}
 @media(max-width:560px){main{margin:24px auto}.heading{align-items:flex-start}h1{font-size:23px}}
 </style>  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="brand-cursor.css">
 </head><body data-page="notifications"><header><a class="brand" href="index.html">WE <span>WRITE</span></a><a class="back" href="index.html">← Back to feed</a></header>
 <main><div class="heading"><div><h1>Notifications</h1><div class="sub">Replies and reactions to your posts</div></div><button id="readAll">Mark all read</button></div><section id="items"><div class="empty">Loading notifications…</div></section></main>
 <script type="module">
@@ -23,4 +24,5 @@ const q=query(collection(db,'notifications'),where('recipientUid','==',user.uid)
 onSnapshot(q,snap=>{latest=snap.docs;root.innerHTML='';if(snap.empty){root.innerHTML='<div class="empty">You are all caught up ✨</div>';return;}
 snap.forEach(d=>{const n=d.data(),el=document.createElement('article');el.className='item '+(!n.read?'unread':'');const verb=n.type==='reply'?'replied to your post':'reacted to your post';el.innerHTML='<span class="dot"></span><div class="message"><strong>'+safe(n.actorName)+'</strong> '+verb+'<div class="meta">'+(n.createdAt?.toDate?n.createdAt.toDate().toLocaleString():'Just now')+'</div></div><button>Open</button>';el.querySelector('button').addEventListener('click',async()=>{if(!n.read)await updateDoc(doc(db,'notifications',d.id),{read:true});location.href='post-detail.html?id='+encodeURIComponent(n.postId)});root.appendChild(el);});});
 document.getElementById('readAll').addEventListener('click',async()=>{const batch=writeBatch(db);latest.filter(d=>!d.data().read).forEach(d=>batch.update(doc(db,'notifications',d.id),{read:true}));if(latest.length)await batch.commit();});
-</script></body></html>
+</script>  <script src="brand-cursor.js" defer data-cursor-mark="W"></script>
+</body></html>

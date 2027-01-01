@@ -179,3 +179,27 @@ button:disabled{cursor:not-allowed!important;opacity:.58;transform:none!importan
   [data-page="notifications"] .heading{flex-direction:column}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+
+/* WE WRITE branded actions: sharp readable rose primary, calm secondary surfaces. */
+[data-page] .post-btn,[data-page="compose"] #post,[data-page="reply"] #reply,
+[data-page="detail"] .submit,[data-page="name"] button#continue,[data-page="feed"] .empty-cta,
+[data-page="music"] .upload-btn,[data-page="music"] .btn-upload{
+ color:#210a16!important;background:linear-gradient(120deg,#ff6d9c,#ff9ab5)!important;
+ border:1px solid rgba(255,151,184,.85)!important;box-shadow:0 7px 18px rgba(240,68,114,.17)!important;
+ font-weight:800!important;text-shadow:none!important}
+[data-page] .post-btn:hover,[data-page="compose"] #post:hover,[data-page="reply"] #reply:hover,
+[data-page="detail"] .submit:hover,[data-page="name"] button#continue:hover,[data-page="feed"] .empty-cta:hover,
+[data-page="music"] .upload-btn:hover,[data-page="music"] .btn-upload:hover{
+ color:#1c0711!important;background:linear-gradient(120deg,#ff8eb1,#ffb1c6)!important;
+ border-color:#ffc4d4!important;box-shadow:0 0 0 3px rgba(240,68,114,.1),0 10px 24px rgba(240,68,114,.22)!important}
+[data-page="feed"] .card-action-btn,[data-page="detail"] .card-action-btn,
+[data-page="notifications"] button,[data-page="admin"] button{
+ color:#71334b!important;background:#fff3f7!important;border-color:#f1cbd8!important;text-shadow:none!important}
+[data-page="feed"] .card-action-btn:hover,[data-page="detail"] .card-action-btn:hover,
+[data-page="notifications"] button:hover,[data-page="admin"] button:hover{
+ color:#50152d!important;background:#ffe5ee!important;border-color:#e99bb5!important;
+ box-shadow:0 0 0 3px rgba(240,68,114,.07)!important}
+[data-page] button:focus-visible,[data-page] a:focus-visible,[data-page] input:focus-visible,
+[data-page] textarea:focus-visible,[data-page] select:focus-visible{
+ outline:3px solid rgba(239,91,143,.42)!important;outline-offset:3px!important}
