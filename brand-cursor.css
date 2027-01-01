@@ -13,3 +13,5 @@ html.has-brand-cursor body,html.has-brand-cursor body *:not(input):not(textarea)
 @keyframes writeCursorPulse{0%,100%{opacity:.35;transform:rotate(14deg) scale(.82)}50%{opacity:.82;transform:rotate(30deg) scale(1.1)}}
 @keyframes writeCursorClick{from{transform:scale(.7);opacity:1}to{transform:scale(1.65);opacity:0}}
 @media(prefers-reduced-motion:reduce){.brand-cursor::before{animation:none}.brand-cursor-trail{transition:none}}
+
+.brand-cursor.is-hidden,.brand-cursor-trail.is-hidden{opacity:0!important}
